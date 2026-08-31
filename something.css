@@ -1,0 +1,11 @@
+.profile{
+    color: green;
+    background-color: black;
+    width: 100%; height: 90%;
+    padding: 35px; border: 7px solid green;
+    margin: 18px; text-align: center;
+     @media (min-width: …)
+
+      
+
+}
